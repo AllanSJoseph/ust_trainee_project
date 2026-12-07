@@ -1,7 +1,7 @@
 
 
 def main():
-    print("Inside main funcrtion")
+    print("Inside main function")
 
 
 if __name__ == "__main__":
